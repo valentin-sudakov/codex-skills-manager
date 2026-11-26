@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-label="Макет приложения Skill Map: категории слева, карта навыков в центре, описание выбранного навыка справа">
+  <defs>
+    <style>
+      text { font-family: '.AppleSystemUIFont', 'SF Pro Text', sans-serif; fill:#22252b; }
+      .muted { fill:#727782; }
+      .small { font-size:12px; }
+      .body { font-size:13px; }
+      .label { font-size:14px; font-weight:600; }
+      .heading { font-size:22px; font-weight:600; letter-spacing:-.25px; }
+      .icon { font-size:17px; font-weight:500; }
+      .path { font-family: '.AppleSystemUIFontMonospaced-Regular', 'SF Mono', monospace; font-size:11px; fill:#727782; }
+    </style>
+  </defs>
+  <rect width="1280" height="760" rx="13" fill="#f7f8fa"/>
+  <rect x="0" y="0" width="228" height="760" rx="13" fill="#e9ebef"/>
+  <rect x="216" y="0" width="12" height="760" fill="#e9ebef"/>
+  <rect x="228" y="0" width="692" height="760" fill="#f8f9fb"/>
+  <rect x="920" y="0" width="360" height="760" rx="13" fill="#ffffff"/>
+  <rect x="920" y="0" width="12" height="760" fill="#ffffff"/>
+  <path d="M0 54H1280 M228 54V760 M920 54V760" stroke="#d8dbe1" stroke-width="1"/>
+  <circle cx="20" cy="27" r="6" fill="#ff5f57"/><circle cx="40" cy="27" r="6" fill="#febc2e"/><circle cx="60" cy="27" r="6" fill="#28c840"/>
+  <text x="91" y="32" class="label">Skill Map</text>
+  <text x="247" y="33" class="muted body">Все навыки</text>
+  <rect x="666" y="12" width="236" height="30" rx="8" fill="#ffffff" stroke="#d8dbe1"/>
+  <text x="681" y="32" class="muted body">⌕  Поиск навыков</text>
+  <text x="942" y="32" class="muted body">Навык</text>
+  <text x="1175" y="32" class="muted body">Обновить</text>
+
+  <text x="19" y="88" class="small muted">Библиотека</text>
+  <rect x="8" y="99" width="210" height="33" rx="8" fill="#d5e4fb"/>
+  <text x="20" y="121" class="body" fill="#1357a6">▦  Все навыки</text><text x="190" y="121" class="small muted">76</text>
+  <text x="20" y="156" class="body">◌  Нужны описания</text><text x="191" y="156" class="small muted">3</text>
+  <text x="19" y="195" class="small muted">Категории</text>
+  <text x="20" y="226" class="body">▾  Дизайн</text><text x="188" y="226" class="small muted">18</text>
+  <text x="41" y="256" class="body muted">Интерфейсы</text>
+  <text x="41" y="283" class="body muted">Анимация</text>
+  <text x="41" y="310" class="body muted">Figma</text>
+  <text x="20" y="349" class="body">›  Разработка</text><text x="188" y="349" class="small muted">16</text>
+  <text x="20" y="382" class="body">›  Продукт и аналитика</text><text x="188" y="382" class="small muted">12</text>
+  <text x="20" y="415" class="body">›  Контент и документы</text><text x="188" y="415" class="small muted">11</text>
+  <text x="20" y="448" class="body">›  Инструменты Codex</text><text x="188" y="448" class="small muted">8</text>
+  <text x="20" y="481" class="body">›  Прочее</text><text x="188" y="481" class="small muted">11</text>
+  <path d="M16 697H211" stroke="#d1d5db"/>
+  <text x="19" y="722" class="small muted">Обновлено только что</text>
+
+  <text x="256" y="96" class="heading">Карта навыков</text>
+  <text x="256" y="121" class="body muted">Категории → подкатегории → навыки</text>
+  <rect x="804" y="76" width="92" height="26" rx="13" fill="#edf0f4"/><text x="821" y="94" class="small muted">76 навыков</text>
+  <text x="256" y="166" class="label">Дизайн</text><text x="319" y="166" class="small muted">18</text>
+  <path d="M256 178H896" stroke="#dce0e5"/>
+  <text x="256" y="208" class="small muted">Интерфейсы</text>
+  <rect x="256" y="221" width="201" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="271" y="247" class="label">impeccable</text><text x="271" y="270" class="small muted">Аудит и улучшение UI</text>
+  <rect x="470" y="221" width="201" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="485" y="247" class="label">ui-ux-pro-max</text><text x="485" y="270" class="small muted">Паттерны интерфейса</text>
+  <rect x="684" y="221" width="212" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="699" y="247" class="label">frontend-design</text><text x="699" y="270" class="small muted">Визуальный дизайн</text>
+  <text x="256" y="337" class="small muted">Анимация</text>
+  <rect x="256" y="350" width="201" height="79" rx="10" fill="#ffffff" stroke="#a9cafa" stroke-width="2"/>
+  <text x="271" y="376" class="label">cinematic-scroll</text><text x="271" y="399" class="small muted">Сценарии прокрутки</text>
+  <rect x="470" y="350" width="201" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="485" y="376" class="label">scroll-craft</text><text x="485" y="399" class="small muted">Сайты с прокруткой</text>
+  <rect x="684" y="350" width="212" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="699" y="376" class="label">animate</text><text x="699" y="399" class="small muted">Анимация компонентов</text>
+  <text x="256" y="467" class="small muted">Figma</text>
+  <rect x="256" y="480" width="201" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="271" y="506" class="label">figma-use</text><text x="271" y="529" class="small muted">Работа с макетами</text>
+  <rect x="470" y="480" width="201" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="485" y="506" class="label">figma-generate-design</text><text x="485" y="529" class="small muted">Создание экранов</text>
+  <text x="256" y="610" class="label">Разработка</text><text x="363" y="610" class="small muted">16</text>
+  <path d="M256 622H896" stroke="#dce0e5"/>
+  <rect x="256" y="638" width="201" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="271" y="664" class="label">security-engineer</text><text x="271" y="687" class="small muted">Проверка безопасности</text>
+  <rect x="470" y="638" width="201" height="79" rx="10" fill="#ffffff" stroke="#dce0e5"/>
+  <text x="485" y="664" class="label">principal-software-...</text><text x="485" y="687" class="small muted">Архитектура систем</text>
+
+  <text x="946" y="100" class="small muted">Дизайн  ›  Анимация</text>
+  <text x="946" y="141" class="heading">cinematic-scroll</text>
+  <rect x="946" y="161" width="110" height="24" rx="12" fill="#edf3fc"/><text x="959" y="177" class="small" fill="#386fb2">Мой навык</text>
+  <path d="M946 209H1254" stroke="#e4e6ea"/>
+  <text x="946" y="243" class="label">Описание</text>
+  <text x="946" y="275" class="body">Помогает создавать выразительные</text>
+  <text x="946" y="298" class="body">сайты с анимацией, связанной</text>
+  <text x="946" y="321" class="body">с прокруткой. Подходит для</text>
+  <text x="946" y="344" class="body">продуктовых историй и портфолио.</text>
+  <rect x="946" y="377" width="195" height="32" rx="8" fill="#ffffff" stroke="#d7dbe2"/>
+  <text x="958" y="398" class="body">Редактировать описание</text>
+  <text x="946" y="448" class="label">Категория</text>
+  <text x="946" y="478" class="body">Дизайн  ›  Анимация</text>
+  <text x="946" y="507" class="body" fill="#286ec4">Изменить категорию</text>
+  <path d="M946 538H1254" stroke="#e4e6ea"/>
+  <text x="946" y="570" class="label">Источник</text>
+  <text x="946" y="597" class="path">~/.codex/skills/cinematic-scroll</text>
+  <text x="946" y="719" class="small muted">Макет интерфейса · пример данных</text>
+</svg>
